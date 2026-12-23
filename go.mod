@@ -1,4 +1,4 @@
-module github.com/veltylabs/email
+module webtyp.com/email
 
 go 1.26.8
 

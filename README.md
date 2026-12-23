@@ -26,7 +26,7 @@ package main
 import (
 	"log"
 
-	"github.com/veltylabs/email"
+	"webtyp.com/email"
 	"webtyp.com/notify"
 )
 

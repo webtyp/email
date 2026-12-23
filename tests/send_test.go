@@ -1,4 +1,3 @@
-//go:build !wasm
 
 package email_test
 
@@ -10,7 +9,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/veltylabs/email"
+	"webtyp.com/email"
 	"webtyp.com/msgtype"
 	"webtyp.com/notify"
 )
