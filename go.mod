@@ -11,6 +11,6 @@ require (
 )
 
 require (
-	webtyp.com/events v0.1.17 // indirect
-	webtyp.com/model v0.2.34 // indirect
+	webtyp.com/events v0.1.24 // indirect
+	webtyp.com/model v0.2.38 // indirect
 )
