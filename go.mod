@@ -6,7 +6,7 @@ require webtyp.com/notify v0.2.3
 
 require (
 	webtyp.com/fmt v1.0.3
-	webtyp.com/lang v0.1.29
+	webtyp.com/lang v0.1.30
 	webtyp.com/msgtype v0.1.0
 )
 
