@@ -12,7 +12,7 @@ require (
 
 require (
 	webtyp.com/context v0.0.23 // indirect
-	webtyp.com/events v0.1.24 // indirect
+	webtyp.com/events v0.1.25 // indirect
 	webtyp.com/js v0.1.15 // indirect
-	webtyp.com/model v0.2.38 // indirect
+	webtyp.com/model v0.3.0 // indirect
 )
